@@ -1,0 +1,76 @@
+body{
+ font-family: "Comfortaa", sans-serif;
+ color: rgb(63, 24, 141);
+  padding: 35px;
+  background-color:  rgb(182, 174, 239);
+ text-align: left;
+line-height: 1.6;
+font-size: 17px;
+}
+.title {
+  font-family: "Satisfy", cursive;
+  font-size: 40px;
+	color: #1f2f89;
+
+}
+
+.dog {
+width:150px
+}
+
+.dog:hover {
+  box-shadow: 0 0 100px rgb(33, 56, 134);
+}
+
+.home {
+  background-color: rgb(64, 64, 155); 
+}
+
+.home a {
+  color: white;
+  text-decoration: none;
+}
+
+body.care-page {
+  background-color: rgb(200, 209, 252);
+}
+
+body.facts-page {
+  background-color: rgb(255, 213, 251);
+}
+
+.golddog {
+  width: 150px;
+}
+
+@keyframes spin {
+  from{ transform: rotate(0deg);}
+  to { transform: rotate(360deg)}
+}
+
+.golddog:hover {
+ animation: spin 1.5s linear infinite;
+}
+
+.facts {
+  background-color: rgb(64, 64, 155);
+}
+
+.facts a {
+  color: white;
+  text-decoration: none;
+}
+
+.care {
+  background-color: #1f2f89;
+}
+
+.care a {
+  color: white;
+  text-decoration:none ;
+}
+
+.adultgolden {
+  width: 250px;
+  margin-bottom: 2em;
+}
