@@ -74,3 +74,12 @@ body.facts-page {
   width: 250px;
   margin-bottom: 2em;
 }
+
+.link {
+  background-color: rgb(64, 64, 155) ;
+}
+
+.link a {
+  color: white;
+  text-decoration: none;
+}
